@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- MODIFIED: Pinipilit ang mobile na i-fit ang buong 1280px na layout sa screen -->
+    <meta name="viewport" content="width=1280">
+    <title>PUP Hymn - Official</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="header-content">
+            <img src="logo.png" alt="PUP Logo" class="logo">
+            <div class="brand-text">
+                <span class="univ-name">Polytechnic University of the Philippines</span>
+                <span class="tagline">The Country's 1st Polytechnic University</span>
+            </div>
+        </div>
+    </header>
+
+    <main class="container">
+        
+        <div class="left-image">
+            <div class="image-card">
+                <img src="pup-image.png" alt="PUP Campus">
+                <div class="image-overlay"></div>
+                <div class="image-copyright">Photo by James Ona © 2016</div>
+            </div>
+        </div>
+
+        <div class="right-content">
+            <div class="player-header">
+                <h1>IMNO NG PUP</h1>
+            </div>
+
+            <div class="lyrics-container" id="lyricsContainer">
+                <div id="lyrics">
+                    <p data-time="12">Sintang Paaralan</p>
+                    <p data-time="15">Tanglaw ka ng bayan</p>
+                    <p data-time="18">Pandayan ng isip ng kabataan</p>
+                    <p data-time="24">Kami ay dumating nang salat sa yaman</p>
+                    <p data-time="29">Hanap na dunong ay iyong alay</p>
+                    <p data-time="35">Ang layunin mong makatao</p>
+                    <p data-time="41">Dinarangal ang Pilipino</p>
+                    <p data-time="47">Ang iyong aral, diwa, adhikang taglay</p>
+                    <p data-time="53">PUP, aming gabay</p>
+                    <p data-time="56">Paaralang dakila</p>
+                    <p data-time="62">PUP, pinagpala</p>
+                    <p data-time="70">Gagamitin ang karunungan</p>
+                    <p data-time="74">Mula sa iyo, para sa bayan</p>
+                    <p data-time="80">Ang iyong aral, diwa, adhikang taglay</p>
+                    <p data-time="86">PUP, aming gabay</p>
+                    <p data-time="89">Paaralang dakila</p>
+                    <p data-time="95">PUP, pinagpala</p>
+                </div>
+            </div>
+
+            <div class="controls-section">
+                <div class="progress-wrapper">
+                    <input type="range" id="progress" value="0" min="0" step="1">
+                    <div class="time-display">
+                        <span id="currentTime">0:00</span>
+                        <span id="duration">0:00</span>
+                    </div>
+                </div>
+                
+                <div class="play-wrapper">
+                    <button id="playPause">▶</button>
+                </div>
+            </div>
+
+            <audio id="audio" src="pup-hymn.mp3"></audio>
+        </div>
+
+    </main>
+
+    <footer>
+        Copyright © 2017 Polytechnic University of the Philippines
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
